@@ -1,15 +1,15 @@
 {
   "name": "Pendem Vamsi",
   "class": "Shadow Monarch",
-  "level": 9,
-  "xp": 15048,
-  "nextLevelXP": 15058,
+  "level": 10,
+  "xp": 149,
+  "nextLevelXP": 28309,
   "stats": {
-    "strength": 149,
-    "agility": 128,
+    "strength": 157,
+    "agility": 134,
     "sense": 92,
-    "intelligence": 155,
-    "vitality": 116
+    "intelligence": 167,
+    "vitality": 120
   },
   "shadows_extracted": 0,
   "achievements": [],
